@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4b1025">
+  <meta name="description" content="BEAUTY STATION.KZ — премиальный магазин косметики. Каталог, поиск и заказ через WhatsApp.">
+  <title>BEAUTY STATION.KZ — Beauty Boutique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="intro" id="intro" aria-label="BEAUTY STATION.KZ">
+    <div class="intro-orbit"></div>
+    <div class="intro-seal"><span class="seal-small">THE BEAUTY BOUTIQUE</span><strong>BEAUTY</strong><b>STATION.KZ</b><i></i></div>
+    <p data-i18n="introQuote">Красота начинается с любви к себе</p>
+  </div>
+
+  <header class="header">
+    <a class="brand" href="#home" aria-label="BEAUTY STATION.KZ">
+      <span class="brand-mark">B<span>.</span></span>
+      <span class="brand-word">BEAUTY<small>STATION.KZ</small></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#home" data-i18n="navHome">Главная</a><a href="#catalog" data-i18n="navCatalog">Каталог</a><a href="#about" data-i18n="navAbout">О магазине</a><a href="#contacts" data-i18n="navContacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <div class="language-switch" aria-label="Language">
+        <button data-lang="ru" class="active">RU</button><button data-lang="kk">KZ</button><button data-lang="en">EN</button>
+      </div>
+      <a class="icon-link social-head" href="https://www.instagram.com/beautystationkz?evlk=cHB5aXA0Z29zNmQ0&utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram">◎</a>
+      <button class="cart-trigger" id="openCart" aria-label="Cart"><span class="bag-icon">♧</span><span class="cart-label" data-i18n="cart">Корзина</span><b id="cartCount">0</b></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" data-i18n="navHome">Главная</a><a href="#catalog" data-i18n="navCatalog">Каталог</a><a href="#about" data-i18n="navAbout">О магазине</a><a href="#contacts" data-i18n="navContacts">Контакты</a>
+    <a href="https://www.instagram.com/beautystationkz?evlk=cHB5aXA0Z29zNmQ0&utm_source=qr" target="_blank" rel="noopener">Instagram @beautystationkz</a>
+  </div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span><span data-i18n="heroEyebrow">BEAUTY • CARE • CONFIDENCE</span><span></span></div>
+        <h1 data-i18n-html="heroTitle">Искусство<br><em>быть собой.</em></h1>
+        <p class="hero-quote" data-i18n="heroQuote">Красота начинается с любви к себе.</p>
+        <p class="hero-desc" data-i18n="heroDesc">Откройте пространство красоты, ухода и маленьких ежедневных ритуалов.</p>
+        <div class="hero-buttons"><a class="button button-gold" href="#catalog" data-i18n="goCatalog">Перейти в каталог <span>↗</span></a><a class="button button-outline" href="#contacts" data-i18n="contactUs">Связаться с нами</a></div>
+        <div class="hero-note"><span>01</span><i></i><span data-i18n="heroNote">YOUR BEAUTY, YOUR STORY</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image-wrap"><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1200&q=88" alt="Премиальная косметика и beauty-ритуал"></div>
+        <div class="hero-frame"></div>
+        <div class="round-sign"><span>BEAUTY</span><b>✦</b><span>STATION.KZ</span></div>
+        <div class="hero-side">BEAUTY IS AN ART — EST. IN YOUR EVERYDAY</div>
+      </div>
+      <div class="hero-bottom"><span>ALMATY · KAZAKHSTAN</span><span>SCROLL TO DISCOVER ↓</span></div>
+    </section>
+
+    <div class="marquee"><div class="marquee-track"><span>BEAUTY IS AN ART ✦ BEAUTY STATION.KZ ✦ LOVE YOURSELF ✦ BEAUTY IS AN ART ✦ BEAUTY STATION.KZ ✦ LOVE YOURSELF ✦</span><span aria-hidden="true">BEAUTY IS AN ART ✦ BEAUTY STATION.KZ ✦ LOVE YOURSELF ✦ BEAUTY IS AN ART ✦ BEAUTY STATION.KZ ✦ LOVE YOURSELF ✦</span></div></div>
+
+    <section class="catalog-section section" id="catalog">
+      <div class="section-heading">
+        <div><div class="eyebrow dark"><span></span><span data-i18n="collectionEyebrow">THE COLLECTION</span><span></span></div><h2 data-i18n-html="catalogTitle">Выбери свою<br><em>красоту.</em></h2></div>
+        <p data-i18n="catalogDesc">Подборка косметики для ваших ежедневных beauty-ритуалов.</p>
+      </div>
+      <div class="catalog-tools">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Поиск по названию или бренду" data-i18n-placeholder="searchPlaceholder"></label>
+        <label class="sort-wrap"><span data-i18n="sortLabel">Сортировка</span><select id="sortSelect"><option value="featured" data-i18n="sortFeatured">По умолчанию</option><option value="priceAsc" data-i18n="sortLow">Сначала дешевле</option><option value="priceDesc" data-i18n="sortHigh">Сначала дороже</option><option value="name" data-i18n="sortName">По названию</option></select></label>
+      </div>
+      <div class="category-row" id="categoryRow"></div>
+      <div class="catalog-meta"><span id="resultsCount">Загрузка каталога…</span><span class="catalog-meta-line"></span><span data-i18n="catalogCurrency">ЦЕНЫ В ТЕНГЕ · ₸</span></div>
+      <div class="product-grid" id="productGrid"><div class="loading-state">BEAUTY STATION.KZ <span>✦</span></div></div>
+      <div class="load-more-wrap"><button class="button button-outline dark-button" id="loadMore" hidden data-i18n="loadMore">Показать ещё</button></div>
+    </section>
+
+    <section class="manifesto section" id="about">
+      <div class="manifesto-image"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1100&q=88" alt="Beauty products still life"></div>
+      <div class="manifesto-copy"><div class="eyebrow"><span></span><span data-i18n="aboutEyebrow">A LITTLE MORE ABOUT US</span><span></span></div><h2 data-i18n-html="aboutTitle">Красота — это<br><em>твой личный</em><br>ритуал.</h2><p data-i18n="aboutText">BEAUTY STATION.KZ — пространство, где можно выбрать косметику для себя и своих ежедневных ритуалов. Найдите то, что подчеркнёт именно вашу красоту.</p><div class="signature">BEAUTY STATION<span>.</span></div><a class="text-link" href="https://www.instagram.com/beautystationkz?evlk=cHB5aXA0Z29zNmQ0&utm_source=qr" target="_blank" rel="noopener">INSTAGRAM @BEAUTYSTATIONKZ ↗</a></div>
+      <div class="manifesto-number">B<span>.</span>S</div>
+    </section>
+
+    <section class="contact-section section" id="contacts">
+      <div class="contact-top"><div class="eyebrow dark"><span></span><span data-i18n="contactEyebrow">LET’S STAY CONNECTED</span><span></span></div><h2 data-i18n-html="contactTitle">Будем на <em>связи.</em></h2><p data-i18n="contactDesc">Выберите удобный способ связаться с BEAUTY STATION.KZ.</p></div>
+      <div class="contact-grid">
+        <a class="contact-card" href="https://www.instagram.com/beautystationkz?evlk=cHB5aXA0Z29zNmQ0&utm_source=qr" target="_blank" rel="noopener"><span class="contact-icon instagram-icon">◎</span><span class="contact-label">INSTAGRAM</span><strong>@beautystationkz</strong><span class="contact-arrow">↗</span></a>
+        <a class="contact-card" href="https://wa.me/77006005003" target="_blank" rel="noopener"><span class="contact-icon whatsapp-icon">◉</span><span class="contact-label">WHATSAPP</span><strong>+7 700 600 50 03</strong><span class="contact-arrow">↗</span></a>
+        <a class="contact-card" href="https://2gis.kz/almaty/geo/70000001119342332/76.948468,43.219166" target="_blank" rel="noopener"><span class="contact-icon gis-icon">2</span><span class="contact-label">2GIS</span><strong data-i18n="findUs">Найти нас на карте</strong><span class="contact-arrow">↗</span></a>
+        <a class="contact-card" href="tel:+77006005003"><span class="contact-icon phone-icon">⌕</span><span class="contact-label" data-i18n="phoneLabel">ТЕЛЕФОН</span><strong>+7 700 600 50 03</strong><span class="contact-arrow">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main"><a class="footer-brand" href="#home">BEAUTY<br><span>STATION.KZ</span></a><p data-i18n="footerQuote">Красота начинается с любви к себе.</p><a class="back-top" href="#home" data-i18n="backTop">НАВЕРХ ↑</a></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> BEAUTY STATION.KZ</span><span>BURGUNDY · IVORY · GOLD</span><div class="footer-links"><a href="https://www.instagram.com/beautystationkz?evlk=cHB5aXA0Z29zNmQ0&utm_source=qr" target="_blank" rel="noopener">INSTAGRAM</a><a href="https://wa.me/77006005003" target="_blank" rel="noopener">WHATSAPP</a><a href="https://2gis.kz/almaty/geo/70000001119342332/76.948468,43.219166" target="_blank" rel="noopener">2GIS</a></div></div>
+  </footer>
+
+  <button class="music-button" id="musicButton" aria-label="Music"><span class="music-bars"><i></i><i></i><i></i><i></i></span><span data-i18n="music">MUSIC</span></button>
+  <audio id="backgroundMusic" src="assets/music.mp3" loop preload="none"></audio>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="drawer-head"><div><span class="eyebrow dark">YOUR SELECTION</span><h3 data-i18n="cartTitle">Корзина</h3></div><button class="close-button" id="closeCart" aria-label="Close">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer"><div class="cart-total"><span data-i18n="total">Итого</span><strong id="cartTotal">0 ₸</strong></div><button class="button button-gold checkout-button" id="checkout" data-i18n="checkout">Оформить заказ через WhatsApp ↗</button><p data-i18n="checkoutNote">Заказ будет отправлен в WhatsApp в виде готового сообщения.</p></div>
+  </aside>
+
+  <div class="modal" id="productModal" role="dialog" aria-modal="true"><button class="modal-close" data-close="productModal">×</button><div class="product-modal-content" id="productModalContent"></div></div>
+  <div class="modal image-modal" id="imageModal" role="dialog" aria-modal="true"><button class="modal-close" data-close="imageModal">×</button><img id="zoomImage" alt="Product photo"><div class="zoom-hint" data-i18n="zoomHint">Нажмите вне изображения, чтобы закрыть</div></div>
+  <div class="language-modal" id="languageModal"><div class="language-card"><div class="language-logo">BEAUTY <span>STATION.KZ</span></div><p data-i18n="chooseLanguage">Выберите язык</p><div class="language-options"><button data-lang="ru">Русский <span>RU</span></button><button data-lang="kk">Қазақша <span>KZ</span></button><button data-lang="en">English <span>EN</span></button></div></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
